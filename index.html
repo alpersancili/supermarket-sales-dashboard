@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supermarket sales dashboard</title><meta name="description" content="Interactive dashboard of 1,000 supermarket invoices."><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body><main>
+<h1>Supermarket sales dashboard</h1><p class="muted">Three branches, January to March 2019. Public sample data; no currency is given.</p>
+<div class="filters">
+<label>Month<select id="month"><option value="">All months</option><option value="1">January</option><option value="2">February</option><option value="3">March</option></select></label>
+<label>Branch<select id="branch"><option value="">All branches</option></select></label>
+<label>Customer<select id="type"><option value="">All customers</option><option>Member</option><option>Normal</option></select></label></div>
+<div class="kpis"><div class="card"><span class="muted">Revenue</span><strong id="revenue">–</strong></div><div class="card"><span class="muted">Invoices</span><strong id="invoices">–</strong></div><div class="card"><span class="muted">Average invoice</span><strong id="basket">–</strong></div><div class="card"><span class="muted">Average rating (of 10)</span><strong id="rating">–</strong></div></div>
+<div class="grid"><section class="card wide"><h2>Revenue per day</h2><div id="daily"></div></section>
+<section class="card"><h2>Revenue by product line</h2><div id="lines"></div></section><section class="card"><h2>Revenue by hour of day</h2><div id="hours"></div></section></div>
+<details class="card"><summary>Show numbers as a table</summary><table><thead><tr><th>Branch or product line</th><th>Revenue</th><th>Share</th></tr></thead><tbody id="table"></tbody></table></details>
+<footer class="muted"><p id="status" role="status">Loading sales data</p><p>Built by Alper Sancılı with Claude Code. <a href="https://github.com/alpersancili/supermarket-sales-dashboard">Code on GitHub</a></p></footer>
+</main><div id="tip" hidden></div></body></html>
